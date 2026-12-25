@@ -1,0 +1,5 @@
+"index","status","close_2024_pts","return_2024_pct","close_2025_pts","return_2025_pct","level_dec_2026_pts","approx_2026_ytd_pct","notes"
+"EGX 30","Active",29740.0,19.47,41828.97,40.65,50760.8,21.35,"Market-cap weighted main benchmark (30 most liquid stocks); EGP nominal returns"
+"EGX 50 EWI","Discontinued (Aug 2023)",NaN,NaN,NaN,NaN,NaN,NaN,"Officially suspended/discontinued by the Egyptian Exchange (EGX) on August 1, 2023; replaced in practice by EGX 70 EWI & EGX 100 EWI"
+"EGX 100 EWI","Active",11217.62,NaN,17425.45,55.34,22149.0,27.11,"Equal-weighted broad market (EGX 30 + EGX 70 constituents); 2025 close derived from 2024 close * 1.5534"
+"EGX 70 EWI","Active",NaN,NaN,16555.0,61.19,16555.0,NaN,"Equal-weighted small & mid-cap index (added for context alongside discontinued EGX 50 EWI); late Dec 2026 level ~16,555 pts"

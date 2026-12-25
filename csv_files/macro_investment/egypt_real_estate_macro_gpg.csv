@@ -1,0 +1,28 @@
+section,entity,metric_1_name,metric_1_val,metric_2_name,metric_2_val,metric_3_name,metric_3_val,source_pdf
+Price Change (Egypt),1-Year,nominal_pct,-12.52,real_pct,,,,1-Year House Price Change
+Price Change (Egypt),3-Year,nominal_pct,43.88,real_pct,-16.16,,,3-Year House Price Change
+Price Change (Egypt),5-Year,nominal_pct,,real_pct,-24.12,,,5-Year House Price Change (Real)
+Price Change (Egypt),10-Year,nominal_pct,145.68,real_pct,-55.89,,,10-Year House Price Change
+HPI Summary (2012Q3-2026Q2),Egypt (13.8 yrs),nominal_pct,222.74,real_pct,-51.86,ann_real_pct,-5.18,Egypt House Price Index
+HPI 10Y (Index Page),Egypt (10 yrs),nominal_pct,174.99,real_pct,-59.94,latest_index,6003.0,Egypt House Price Index
+1-Bed Price Trend (USD),Cairo,h1_2025,108000,h2_2025,108000,h2_2026,73000,Egypt Property Prices (1-Bed)
+1-Bed Price Trend (USD),Cairo (New Cairo),h1_2024,142000,h2_2025,124000,h2_2026,100000,Egypt Property Prices (1-Bed)
+1-Bed Price Trend (USD),Cairo (6th of October),h1_2024,162000,h2_2025,200000,h2_2026,220000,Egypt Property Prices (1-Bed)
+City Benchmark (H2 2026 USD),Cairo (All),all_bed_yield_pct,10.86,bed1_yield_pct,12.66,p1_p2_p3_usd,"73000/116000/136000",City Yields & Prices
+City Benchmark (H2 2026 USD),Cairo (New Cairo),all_bed_yield_pct,9.38,bed1_yield_pct,9.36,p1_p2_p3_usd,"100000/156000/157000",City Yields & Prices
+City Benchmark (H2 2026 USD),Cairo (6th of October),all_bed_yield_pct,5.49,bed1_yield_pct,4.20,p1_p2_p3_usd,"220000/196000/208000",City Yields & Prices
+City Benchmark (H2 2026 USD),Alexandria,all_bed_yield_pct,4.49,bed1_yield_pct,,p1_p2_p3_usd,"N/A/86000/138000",City Yields & Prices
+Rent Benchmark (H2 2026 USD),Cairo (All),r1_usd,770,r2_usd,990,r3_usd,990,Egypt Rent Prices (1-3 Bed)
+Rent Benchmark (H2 2026 USD),Cairo (New Cairo),r1_usd,780,r2_usd,1130,r3_usd,1140,Egypt Rent Prices (1-3 Bed)
+Rent Benchmark (H2 2026 USD),Cairo (6th of October),r1_usd,770,r2_usd,960,r3_usd,1240,Egypt Rent Prices (1-3 Bed)
+Rent Benchmark (H2 2026 USD),Alexandria,r1_usd,,r2_usd,400,r3_usd,480,Egypt Rent Prices (1-3 Bed)
+MENA Comparison,Turkey,gross_yield_pct,7.86,price_to_rent_yrs,14,gdp_per_cap_usd,18230,Multiple GPG Reports
+MENA Comparison,Egypt,gross_yield_pct,7.68,price_to_rent_yrs,15,gdp_per_cap_usd,3580,Multiple GPG Reports
+MENA Comparison,Saudi Arabia,gross_yield_pct,7.45,price_to_rent_yrs,17,gdp_per_cap_usd,35840,Multiple GPG Reports
+MENA Comparison,Morocco,gross_yield_pct,7.36,price_to_rent_yrs,15,gdp_per_cap_usd,5150,Multiple GPG Reports
+MENA Comparison,Tunisia,gross_yield_pct,5.35,price_to_rent_yrs,20,gdp_per_cap_usd,4830,Multiple GPG Reports
+MENA Comparison,UAE,gross_yield_pct,5.21,price_to_rent_yrs,21,gdp_per_cap_usd,53840,Multiple GPG Reports
+MENA Comparison,Qatar,gross_yield_pct,4.99,price_to_rent_yrs,20,gdp_per_cap_usd,76530,Multiple GPG Reports
+MENA Comparison,Israel,gross_yield_pct,3.05,price_to_rent_yrs,32,gdp_per_cap_usd,64280,Multiple GPG Reports
+Tax & Transaction Costs,Rental Income Tax,usd_1500_mo_pct,9.50,usd_6000_mo_pct,11.20,usd_12000_mo_pct,12.50,Guide to Property Taxes
+Tax & Transaction Costs,Roundtrip Sale Cost,buyer_pct_range,"4.0-5.0",seller_pct_range,"2.0-3.0",disposal_tax_gross_pct,2.50,Guide to Property Taxes
